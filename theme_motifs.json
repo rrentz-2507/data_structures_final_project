@@ -1,0 +1,50 @@
+{
+  "isolation": {
+    "display_name": "Isolation & Solitude",
+    "description": "Explores physical or emotional detachment from society.",
+    "motifs": ["lighthouses", "barren landscapes", "clocks", "mirrors", "empty corridors"],
+    "color_palette": ["#1C2A38", "#4A607A", "#99AAB8", "#D1DDE6"],
+    "target_traits": {
+      "stoic": 1.0,
+      "melancholy": 0.8,
+      "intense": 0.6,
+      "vulnerable": 0.6
+    }
+  },
+  "ambition": {
+    "display_name": "Relentless Ambition",
+    "description": "The pursuit of power or success at all personal costs.",
+    "motifs": ["skyscrapers", "glass reflections", "sharp suits", "chess pieces"],
+    "color_palette": ["#0F0F0F", "#8B0000", "#C0C0C0", "#DAA520"],
+    "target_traits": {
+      "calculated": 1.0,
+      "charismatic": 0.8,
+      "ruthless": 0.8,
+      "intense": 0.8
+    }
+  },
+  "redemption": {
+    "display_name": "Guilt & Redemption",
+    "description": "A flawed protagonist seeking atonement for past mistakes.",
+    "motifs": ["rain", "shadows and light", "tattered journals", "crosses/symbols"],
+    "color_palette": ["#2C3E50", "#E67E22", "#BDC3C7", "#7F8C8D"],
+    "target_traits": {
+      "brooding": 1.0,
+      "resilient": 0.8,
+      "vulnerable": 0.8,
+      "stoic": 0.6
+    }
+  },
+  "paranoia": {
+    "display_name": "Psychological Paranoia",
+    "description": "Unraveling trust where reality and illusion blur.",
+    "motifs": ["surveillance cameras", "flickering lights", "distorted glass", "pills"],
+    "color_palette": ["#1A252C", "#27AE60", "#F1C40F", "#34495E"],
+    "target_traits": {
+      "intense": 1.0,
+      "eccentric": 1.0,
+      "unpredictable": 0.8,
+      "vulnerable": 0.6
+    }
+  }
+}

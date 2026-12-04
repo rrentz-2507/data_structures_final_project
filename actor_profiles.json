@@ -1,0 +1,39 @@
+
+  [
+    {
+    "actor_id": 101,
+    "name": "Willem Dafoe",
+    "traits": {
+      "intense": 1.0,
+      "eccentric": 1.0,
+      "unpredictable": 0.8,
+      "vulnerable": 0.8,
+      "stoic": 0.6
+    },
+    "past_genres": ["Drama", "Horror", "Indie", "Thriller"]
+  },
+  {
+    "actor_id": 102,
+    "name": "Cillian Murphy",
+    "traits": {
+      "calculated": 1.0,
+      "intense": 1.0,
+      "stoic": 0.8,
+      "brooding": 0.8,
+      "charismatic": 0.8
+    },
+    "past_genres": ["Drama", "Sci-Fi", "Historical"]
+  },
+  {
+    "actor_id": 103,
+    "name": "Florence Pugh",
+    "traits": {
+      "vulnerable": 1.0,
+      "resilient": 0.8,
+      "charismatic": 0.8,
+      "intense": 0.8,
+      "unpredictable": 0.8
+    },
+    "past_genres": ["Drama", "Horror", "Period"]
+  }
+]
