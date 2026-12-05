@@ -5,15 +5,12 @@ class MaxHeap:
     self.heap = []
 
   def _parent(self, i: int) -> int:
-
     return (i - 1) // 2
 
   def _left_child(self, i: int) -> int:
-
     return 2 * i + 1
 
   def _right_child(self, i: int) -> int:
-
     return 2 * i + 2
 
   def __len__(self) -> int:
