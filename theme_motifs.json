@@ -46,5 +46,77 @@
       "unpredictable": 0.8,
       "vulnerable": 0.6
     }
+  },
+    "rebellion": {
+    "display_name": "Rebellion & Dissent",
+    "description": "Challenging oppressive systems against overwhelming odds.",
+    "motifs": ["graffiti", "megaphones", "broken chains", "smoke"],
+    "color_palette": ["#8B0000", "#FF4500", "#2F4F4F", "#FFFFFF"],
+    "target_traits": {
+      "resilient": 1.0,
+      "charismatic": 0.9,
+      "unpredictable": 0.7,
+      "intense": 0.7
+    }
+  },
+    "cyberpunk": {
+    "display_name": "Cyberpunk Dystopia",
+    "description": "High-tech surveillance, neon-lit alleyways, and corporate greed.",
+    "motifs": ["neon signs", "rain-slicked streets", "holographic ads", "cybernetic implants"],
+    "color_palette": ["#00F0FF", "#FF007F", "#1A0033", "#050505"],
+    "target_traits": {
+      "calculated": 1.0,
+      "eccentric": 0.8,
+      "unpredictable": 0.8,
+      "ruthless": 0.7
+    }
+  },
+  "gothic": {
+    "display_name": "Gothic Dread",
+    "description": "Decaying manors, ancestral curses, and haunting psychological dread.",
+    "motifs": ["heavy fog", "decaying architecture", "candelabras", "faded portraits"],
+    "color_palette": ["#1B1B1B", "#4A0E17", "#2C3539", "#8B8D8F"],
+    "target_traits": {
+      "melancholy": 1.0,
+      "brooding": 0.9,
+      "vulnerable": 0.8,
+      "intense": 0.7
+    }
+  },
+  "cosmic": {
+    "display_name": "Cosmic Discovery",
+    "description": "The wonder and existential solitude of deep space exploration.",
+    "motifs": ["starfields", "silent cockpits", "distant nebulae", "airlocks"],
+    "color_palette": ["#0B0C10", "#1F2833", "#C5C6C7", "#66FCF1"],
+    "target_traits": {
+      "stoic": 1.0,
+      "resilient": 0.9,
+      "calculated": 0.8,
+      "vulnerable": 0.6
+    }
+  },
+  "noir": {
+    "display_name": "Neo-Noir Investigation",
+    "description": "Morally ambiguous detectives unraveling corruption in a cynical city.",
+    "motifs": ["venetian blinds", "cigarette smoke", "trench coats", "ticking clocks"],
+    "color_palette": ["#121212", "#333333", "#E0E0E0", "#A93226"],
+    "target_traits": {
+      "brooding": 1.0,
+      "cynical": 0.9,
+      "resilient": 0.8,
+      "stoic": 0.7
+    }
+  },
+  "mythic": {
+    "display_name": "Mythic Heroism",
+    "description": "An ancient quest to restore balance to a fractured world.",
+    "motifs": ["glowing runes", "ancient banners", "shattered swords", "mountain peaks"],
+    "color_palette": ["#2C3E50", "#D4AC0D", "#27AE60", "#7F8C8D"],
+    "target_traits": {
+      "charismatic": 1.0,
+      "resilient": 0.9,
+      "stoic": 0.8,
+      "intense": 0.7
+    }
   }
 }

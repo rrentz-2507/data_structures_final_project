@@ -1,4 +1,4 @@
-from casting_engine import Actor, Theme
+from models import Actor
 
 class MaxHeap:
   def __init__(self):
@@ -65,16 +65,3 @@ class MaxHeap:
         self.heap[largest] = temp
         i = largest
 
-  def get_top_k_actors(
-    self, theme_key: str, k: int
-  ) -> list[tuple[float, Actor]]:
-    """Returns the top K actors for a given theme ordered by highest match score."""
-    actors = self.score_all_actors(theme_key)
-    heap = MaxHeap()
-    for score,actor in actors:
-      heap.insert(score,actor)
-    results = []
-    for _ in range(min(k, len(heap))):
-      score, name, actor = heap.pop()
-      results.append((score, actor))
-    return results

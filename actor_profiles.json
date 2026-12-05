@@ -35,5 +35,115 @@
       "unpredictable": 0.8
     },
     "past_genres": ["Drama", "Horror", "Period"]
+  },
+  {
+    "actor_id": 104,
+    "name": "Viola Davis",
+    "traits": {
+      "resilient": 1.0,
+      "intense": 0.9,
+      "charismatic": 0.9,
+      "vulnerable": 0.8,
+      "calculated": 0.7
+    },
+    "past_genres": ["Drama", "Crime", "Action", "Historical"]
+  },
+  {
+    "actor_id": 105,
+    "name": "Denzel Washington",
+    "traits": {
+      "charismatic": 1.0,
+      "calculated": 0.9,
+      "intense": 0.8,
+      "stoic": 0.8,
+      "resilient": 0.8,
+      "ruthless": 0.6
+    },
+    "past_genres": ["Action", "Crime", "Drama", "Thriller"]
+  },
+    {
+    "actor_id": 106,
+    "name": "Joaquin Phoenix",
+    "traits": {
+      "eccentric": 1.0,
+      "intense": 1.0,
+      "unpredictable": 1.0,
+      "melancholy": 0.9,
+      "vulnerable": 0.8,
+      "brooding": 0.8
+    },
+    "past_genres": ["Drama", "Crime", "Indie", "Thriller"]
+  },
+  {
+    "actor_id": 107,
+    "name": "Tilda Swinton",
+    "traits": {
+      "calculated": 0.9,
+      "stoic": 0.9,
+      "eccentric": 0.9,
+      "unpredictable": 0.8,
+      "ruthless": 0.7
+    },
+    "past_genres": ["Sci-Fi", "Fantasy", "Drama", "Indie"]
+  },
+  {
+    "actor_id": 108,
+    "name": "Oscar Isaac",
+    "traits": {
+      "brooding": 0.9,
+      "charismatic": 0.9,
+      "vulnerable": 0.8,
+      "intense": 0.8,
+      "resilient": 0.7
+    },
+    "past_genres": ["Sci-Fi", "Drama", "Action", "Crime"]
+  },
+    {
+    "actor_id": 109,
+    "name": "Margot Robbie",
+    "traits": {
+      "charismatic": 1.0,
+      "unpredictable": 0.9,
+      "intense": 0.8,
+      "calculated": 0.7,
+      "resilient": 0.7
+    },
+    "past_genres": ["Drama", "Comedy", "Crime", "Action"]
+  },
+  {
+    "actor_id": 110,
+    "name": "Jennifer Lawrence",
+    "traits": {
+      "resilient": 1.0,
+      "intense": 0.9,
+      "vulnerable": 0.9,
+      "unpredictable": 0.8,
+      "charismatic": 0.8
+    },
+    "past_genres": ["Drama", "Sci-Fi", "Action", "Thriller"]
+  },
+  {
+    "actor_id": 111,
+    "name": "Ryan Gosling",
+    "traits": {
+      "stoic": 1.0,
+      "brooding": 0.9,
+      "charismatic": 0.8,
+      "melancholy": 0.8,
+      "calculated": 0.6
+    },
+    "past_genres": ["Sci-Fi", "Drama", "Crime", "Romance"]
+  },
+  {
+    "actor_id": 112,
+    "name": "Timothée Chalamet",
+    "traits": {
+      "vulnerable": 1.0,
+      "melancholy": 0.9,
+      "charismatic": 0.8,
+      "intense": 0.8,
+      "stoic": 0.6
+    },
+    "past_genres": ["Sci-Fi", "Drama", "Historical", "Indie"]
   }
 ]

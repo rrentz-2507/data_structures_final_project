@@ -1,5 +1,5 @@
 import unittest
-from casting_engine import Theme, Actor
+from models import Theme, Actor
 
 class TestTheme(unittest.TestCase):
 

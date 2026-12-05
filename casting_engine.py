@@ -1,76 +1,10 @@
 import json
-#from typing import Dict, List, Optional, Tuple
+
+from max_heap import MaxHeap
+from models import Actor, Theme
 
 
-class Theme:
 
-  """Represents a story theme with visual motifs, color palette, and target traits."""
-
-  def __init__(
-      self,
-      key: str,
-      display_name: str,
-      description: str,
-      motifs: list[str],
-      color_palette: list[str],
-      target_traits: dict[str, float],
-  ):
-    self.key = key
-    self.display_name = display_name
-    self.description = description
-    self.motifs = motifs
-    self.color_palette = color_palette
-    self.target_traits = target_traits
-
-  @classmethod
-  def from_dict(cls, key: str, data: dict) -> 'Theme':
-    """Factory method to instantiate a Theme object from a JSON dictionary entry."""
-    return cls(
-        key=key,
-        display_name=data.get('display_name', key.capitalize()),
-        description=data.get('description', ''),
-        motifs=data.get('motifs', []),
-        color_palette=data.get('color_palette', []),
-        target_traits=data.get('target_traits', {}),
-    )
-
-class Actor:
-  """Represents an actor profile with their name, traits they portray well, and past genres"""
-
-  def __init__(
-      self,
-      actor_id: int,
-      name: str,
-      traits: dict[str,float],
-      past_genres: list[str],
-  ):
-    self.actor_id = actor_id
-    self.name = name
-    self.traits = traits
-    self.past_genres = past_genres
-
-  @classmethod
-  def from_dict(cls, data: dict) -> 'Actor':
-    """Factory method to instantiate an Actor object from a json dictionary"""
-
-    return cls(
-      actor_id = data['actor_id'],
-      name = data['name'],
-      traits = data.get('traits', {}), #defensive programming if key does not exist
-      past_genres = data.get('past_genres',[])
-
-    )
-
-  def compute_match_score(self, target_traits: dict[str,float]) -> float:
-    """Calculates a match score based on the actor's weighted traits and the theme's weighted traits
-    using a summation formula"""
-
-    score = 0.0
-    for trait,value in target_traits.items():
-      if trait in self.traits:
-        score += value * self.traits[trait]
-
-    return round(score, 4)
 
 class CastingEngine:
 
@@ -94,6 +28,14 @@ class CastingEngine:
   def get_theme(self, theme_key: str) -> Theme | None:
     """O(1) Hash Table lookup for a specific theme."""
     return self.themes.get(theme_key)
+  
+  def get_actor_by_name(self, name: str) -> Actor | None:
+    """Returns the Actor object matching the given name (case-insensitive), or None if not found."""
+    search_name = name.strip().lower()
+    for actor in self.actors:
+      if actor.name.lower() == search_name:
+        return actor
+    return None
 
   def score_all_actors(self, theme_key: str) -> list[tuple[float, Actor]]:
     """Calculates match scores for all loaded actors against the given theme."""
@@ -107,3 +49,37 @@ class CastingEngine:
       actor_scores.append((score,actor))
     return actor_scores
       
+  def get_top_k_actors(
+    self, theme_key: str, k: int
+  ) -> list[tuple[float, Actor, list[str]]]:
+    """Returns top K actors, their normalized match percentage, and matching trait names."""
+    theme = self.get_theme(theme_key)
+    if not theme:
+        return []
+
+    # Calculate maximum possible score for normalization
+    max_possible_score = sum(theme.target_traits.values())
+
+    actors = self.score_all_actors(theme_key)
+    heap = MaxHeap()
+
+    for raw_score, actor in actors:
+        # Scale score to 0 - 100%
+        match_percentage = (
+            (raw_score / max_possible_score) * 100
+            if max_possible_score > 0
+            else 0.0
+        )
+        heap.insert(match_percentage, actor)
+
+    results = []
+    for _ in range(min(k, len(heap))):
+        match_percentage, name, actor = heap.pop()
+        matched_traits = [
+            trait
+            for trait in theme.target_traits
+            if trait in actor.traits and actor.traits[trait] > 0
+        ]
+        results.append((match_percentage, actor, matched_traits))
+
+    return results

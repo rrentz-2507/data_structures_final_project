@@ -1,6 +1,7 @@
 import unittest
 from max_heap import MaxHeap
-from casting_engine import Actor, CastingEngine, Theme
+from models import Actor, Theme
+from casting_engine import CastingEngine
 
 class TestMaxHeap(unittest.TestCase):
     def setUp(self):
