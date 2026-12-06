@@ -11,7 +11,7 @@ def display_menu(engine: CastingEngine):
   print("========================================")
 
 def main():
-  # 1. Initialize engine & load data files
+  # Initialize engine & load data files
   engine = CastingEngine()
   try:
     engine.load_themes("theme_motifs.json")
@@ -23,7 +23,7 @@ def main():
       f"Loaded {len(engine.themes)} themes and {len(engine.actors)} actors."
   )
 
-  # 2. Interactive CLI Loop
+  # Interactive CLI Loop
   while True:
     display_menu(engine)
     user_input = (
@@ -62,10 +62,9 @@ def main():
       print("Please enter a valid positive integer for K.")
       continue
 
-    # 3. Get top K actors using MaxHeap ranking pipeline
+    # Get top K actors using MaxHeap ranking pipeline
     results = engine.get_top_k_actors(user_input, k)
 
-    # 4. Display Formatted Results
     # Display Formatted Results
     print(
         f"\nTOP {len(results)} CAST RECOMMENDATIONS FOR '{theme.display_name}'"
@@ -80,7 +79,7 @@ def main():
         print(f"{rank}. {actor.name:<24} | Match: {score:>5.1f}%")
         print(f"   Matched Traits: {traits_str}")
         print("-" * 65)
-    
+    # Prompt for Actor Profile Lookup
     while True:
       actor_input = (
         input(

@@ -104,7 +104,7 @@ class TestCastingEngine(unittest.TestCase):
 
     score1, actor1, traits1 = results[0]
     self.assertAlmostEqual(score1, 87.5, places=1)
-    self.assertEqual(actor1.name, "Cillian Murphy")  # Willem Dafoe has the highest match score
+    self.assertEqual(actor1.name, "Cillian Murphy")  
     self.assertIn("stoic", traits1)
     self.assertIn("intense", traits1)
 
