@@ -118,5 +118,67 @@
       "stoic": 0.8,
       "intense": 0.7
     }
+  },
+    "romance": {
+    "display_name": "Tragic Romance",
+    "description": "Intense emotional connection tested by external fate and heartbreak.",
+    "motifs": ["hand-written letters", "pressed flowers", "train platforms", "shared umbrellas"],
+    "color_palette": ["#4A0E17", "#D4AC0D", "#E6B0AA", "#2C3E50"],
+    "target_traits": {
+      "vulnerable": 1.0,
+      "charismatic": 0.9,
+      "melancholy": 0.7,
+      "intense": 0.6
+    }
+  },
+  "activism": {
+    "display_name": "Feminism & Activism",
+    "description": "Empowered leaders breaking societal barriers and demanding justice.",
+    "motifs": ["courtroom benches", "protest banners", "spotlights", "microphones"],
+    "color_palette": ["#5B2C6F", "#F39C12", "#117864", "#F5EEF8"],
+    "target_traits": {
+      "resilient": 1.0,
+      "charismatic": 0.9,
+      "intense": 0.8,
+      "calculated": 0.7
+    }
+  },
+  "coming_of_age": {
+    "display_name": "Coming of Age",
+    "description": "Navigating the turbulent transition from youth to self-identity.",
+    "motifs": ["bicycles", "yearbook photos", "sunset rooftops", "mixtapes"],
+    "color_palette": ["#F39C12", "#E74C3C", "#3498DB", "#F1C40F"],
+    "target_traits": {
+      "vulnerable": 1.0,
+      "eccentric": 0.8,
+      "resilient": 0.7,
+      "melancholy": 0.6
+    }
+  },
+  "betrayal": {
+    "display_name": "Betrayal & Deception",
+    "description": "Unraveling alliances where hidden motives lead to backstabbing.",
+    "motifs": ["poisoned wine", "whispers in corridors", "concealed daggers", "poker cards"],
+    "color_palette": ["#196F3D", "#7D6608", "#212F3D", "#900C3F"],
+    "target_traits": {
+      "calculated": 1.0,
+      "ruthless": 0.9,
+      "charismatic": 0.8,
+      "unpredictable": 0.7
+    }
+  },
+    "fantasy": {
+    "display_name": "Epic Fantasy Quest",
+    "description": "High-stakes mythic journeys, ancient prophecies, and the struggle between shadow and light.",
+    "motifs": ["ancient crowns", "glowing runes", "dragon crests", "enchanted forests", "shattered swords"],
+    "color_palette": ["#1C2833", "#D4AC0D", "#1E8449", "#76D7EA"],
+    "target_traits": {
+      "charismatic": 1.0,
+      "resilient": 0.9,
+      "stoic": 0.8,
+      "eccentric": 0.7,
+      "unpredictable": 0.6
+    }
   }
+  
 }

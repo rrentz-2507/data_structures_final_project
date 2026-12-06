@@ -136,7 +136,7 @@
   },
   {
     "actor_id": 112,
-    "name": "Timothée Chalamet",
+    "name": "Timothee Chalamet",
     "traits": {
       "vulnerable": 1.0,
       "melancholy": 0.9,
@@ -145,5 +145,101 @@
       "stoic": 0.6
     },
     "past_genres": ["Sci-Fi", "Drama", "Historical", "Indie"]
+  },
+    {
+    "actor_id": 113,
+    "name": "Pedro Pascal",
+    "traits": {
+      "charismatic": 1.0,
+      "resilient": 0.9,
+      "stoic": 0.8,
+      "vulnerable": 0.7,
+      "intense": 0.7
+    },
+    "past_genres": ["Fantasy", "Action", "Drama", "Sci-Fi"]
+  },
+  {
+    "actor_id": 114,
+    "name": "Zendaya",
+    "traits": {
+      "charismatic": 1.0,
+      "vulnerable": 0.9,
+      "resilient": 0.9,
+      "calculated": 0.8,
+      "melancholy": 0.7
+    },
+    "past_genres": ["Sci-Fi", "Drama", "Romance", "Action"]
+  },
+  {
+    "actor_id": 115,
+    "name": "Cate Blanchett",
+    "traits": {
+      "calculated": 1.0,
+      "ruthless": 0.9,
+      "charismatic": 0.9,
+      "stoic": 0.8,
+      "eccentric": 0.8
+    },
+    "past_genres": ["Fantasy", "Drama", "Historical", "Thriller"]
+  },
+  {
+    "actor_id": 116,
+    "name": "Saoirse Ronan",
+    "traits": {
+      "vulnerable": 1.0,
+      "melancholy": 0.9,
+      "resilient": 0.9,
+      "charismatic": 0.8,
+      "eccentric": 0.7
+    },
+    "past_genres": ["Drama", "Historical", "Romance", "Indie"]
+  },
+  {
+    "actor_id": 117,
+    "name": "Mads Mikkelsen",
+    "traits": {
+      "calculated": 1.0,
+      "ruthless": 0.9,
+      "stoic": 0.9,
+      "intense": 0.8,
+      "unpredictable": 0.8
+    },
+    "past_genres": ["Fantasy", "Drama", "Thriller", "Action"]
+  },
+    {
+    "actor_id": 118,
+    "name": "Keanu Reeves",
+    "traits": {
+      "stoic": 1.0,
+      "resilient": 0.9,
+      "intense": 0.8,
+      "brooding": 0.7,
+      "calculated": 0.6
+    },
+    "past_genres": ["Sci-Fi", "Action", "Cyberpunk", "Thriller"]
+  },
+  {
+    "actor_id": 119,
+    "name": "Lupita Nyong'o",
+    "traits": {
+      "vulnerable": 1.0,
+      "intense": 0.9,
+      "resilient": 0.9,
+      "charismatic": 0.8,
+      "melancholy": 0.7
+    },
+    "past_genres": ["Drama", "Horror", "Sci-Fi", "Thriller"]
+  },
+  {
+    "actor_id": 120,
+    "name": "Adam Driver",
+    "traits": {
+      "intense": 1.0,
+      "brooding": 0.9,
+      "stoic": 0.8,
+      "unpredictable": 0.8,
+      "vulnerable": 0.7
+    },
+    "past_genres": ["Drama", "Sci-Fi", "Historical", "Indie"]
   }
 ]
