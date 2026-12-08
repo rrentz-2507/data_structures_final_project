@@ -1,5 +1,13 @@
 # data_structures_final_project
-
+# Introduction/Overview
+- My final project is a Filmmaking Brainstorming Tool that has two elements: the first is a tool that prompts the user for a theme and generates a list of related themes and traits, visual motifs, and colors that could be used to convey that theme to the audience during filmmaking. The second is a casting tool that generates a list of the best-fitting actors for the theme that the user has inputted.
+- The main function is cli.py, which is where the command line interface is written.
+    - actor_profiles.json and theme_motifs.json are the data sources that the program uses to run
+    - models.py contains the classes that read in data and convert it into a usable format for the program
+    - casting_engine.py is where the majority of the program is, as that function combines the Actor and Theme classes from models.py with the MaxHeap to accomplish most of the program's functions
+    - max_heap.py is my code for the MaxHeap I implemented as part of the Bootstrap project. The other part of the Bootstrap project, where I compare my MaxHeap to the built-in python heapq, is found in benchmark_heap.py
+    - unit tests for all of the program's classes and functions are found in the files beginning with test, and those filenames correspond to the classes/functions tested in that file
+      
 # Key Points
 - Construction of different Python classes with constructor and class methods
     - using classes to build up different classes/use of import statements
